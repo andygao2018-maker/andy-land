@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Andy的自留地 - AI编程爱好者个人技术站点">
+    <meta property="og:title" content="Andy的自留地">
+    <meta property="og:description" content="在这里，我用代码创造未来">
+    <title>Andy的自留地 | AI编程爱好者</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
+</head>
+<body>
+    <!-- 背景粒子效果 -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Hero Section (首屏) -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="logo">
+                <span class="logo-icon">✦</span>
+                <span class="logo-text">ANDY'S LAND</span>
+            </div>
+            <h1 class="tagline">
+                <span class="line">「 在这里，我用代码</span>
+                <span class="line accent">创造未来 」</span>
+            </h1>
+            <p class="hero-desc">AI 编程爱好者 | 独立开发者 | 技术探索者</p>
+            <a href="#features" class="cta-button">
+                <span>进入自留地</span>
+                <svg class="arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M19 12l-7 7-7-7"/>
+                </svg>
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <span>SCROLL</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Features Section (功能卡片区) -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">探索领域</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="cards-grid">
+                <div class="card" data-aos="fade-up" data-delay="0">
+                    <div class="card-icon">💻</div>
+                    <h3 class="card-title">AI 编程</h3>
+                    <p class="card-desc">探索人工智能与编程的结合，运用 AI 工具提升开发效率</p>
+                </div>
+                <div class="card" data-aos="fade-up" data-delay="100">
+                    <div class="card-icon">🧠</div>
+                    <h3 class="card-title">深度学习</h3>
+                    <p class="card-desc">研究神经网络与机器学习算法，构建智能应用系统</p>
+                </div>
+                <div class="card" data-aos="fade-up" data-delay="200">
+                    <div class="card-icon">🚀</div>
+                    <h3 class="card-title">项目实战</h3>
+                    <p class="card-desc">将理论付诸实践，从想法到产品的完整开发历程</p>
+                </div>
+                <div class="card" data-aos="fade-up" data-delay="300">
+                    <div class="card-icon">📝</div>
+                    <h3 class="card-title">博客笔记</h3>
+                    <p class="card-desc">记录学习心得与技术总结，分享给同样热爱技术的你</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section (关于区) -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">关于 Andy</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-photo">
+                    <div class="photo-frame">
+                        <img src="images/photo.jpg" alt="Andy" class="photo">
+                        <div class="photo-glow"></div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <blockquote class="quote">
+                        "代码是我与世界对话的方式"
+                    </blockquote>
+                    <div class="bio">
+                        <h3>Andy</h3>
+                        <p class="subtitle">AI 编程爱好者 | 独立开发者</p>
+                        <div class="bio-divider"></div>
+                        <p class="description">
+                            自留地是我记录技术成长、分享探索的数字空间。
+                            在这里，我专注于 AI 编程与技术创新，
+                            分享学习心得、项目实战与代码实践。
+                        </p>
+                        <p class="description">
+                            热爱探索新技术，相信代码可以改变世界。
+                            欢迎来到我的数字花园，让我们一起成长。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section (联系区) -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">联系我</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="contact-content">
+                <div class="social-links">
+                    <a href="mailto:andy2026@163.com" class="social-link" aria-label="Email">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                        <span>邮箱</span>
+                    </a>
+                    <a href="#" class="social-link wechat" aria-label="微信" data-wechat="92823733">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M8.5 11c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm5 0c.83 0 1.5-.67 1.5-1.5S14.33 8 13.5 8 12 8.67 12 9.5s.67 1.5 1.5 1.5zm4.5 4c0 2.76-3.13 5-7 5-.88 0-1.72-.12-2.5-.34-1.52.87-3.5 1.34-5.5 1.34v-.01c1.47-.27 2.87-.9 4.03-1.83.6-.48 1.13-1.05 1.57-1.7-.47-1.03-.74-2.17-.74-3.38 0-3.04 2.27-5.59 5.19-6.02.47-.07 1.01-.11 1.56-.11.56 0 1.09.04 1.6.11 2.92.43 5.19 2.98 5.19 6.02 0 1.21-.27 2.35-.74 3.38.44.65.97 1.22 1.57 1.7 1.16.93 2.56 1.56 4.03 1.83v.01c-2.01 0-3.99-.47-5.5-1.34-.78.22-1.62.34-2.5.34-3.87 0-7-2.24-7-5z"/>
+                        </svg>
+                        <span>微信: 92823733</span>
+                    </a>
+                </div>
+                <form class="contact-form" id="contactForm" action="https://formspree.io/f/your-form-id" method="POST">
+                    <div class="form-group">
+                        <label for="name">姓名</label>
+                        <input type="text" id="name" name="name" placeholder="请输入您的姓名" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">邮箱</label>
+                        <input type="email" id="email" name="email" placeholder="请输入您的邮箱" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">留言</label>
+                        <textarea id="message" name="message" rows="5" placeholder="请输入您想说的话" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <span>发送消息</span>
+                        <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (页脚) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="copyright">© 2025 Andy's Land</p>
+                <p class="motto">Made with ❤️ & ☕</p>
+            </div>
+            <a href="#hero" class="back-to-top" aria-label="返回顶部">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 19V5M5 12l7-7 7 7"/>
+                </svg>
+            </a>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

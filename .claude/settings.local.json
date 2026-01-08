@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(cp:*)",
+      "WebFetch(domain:formspree.io)",
+      "WebSearch",
+      "Bash(git init)",
+      "Bash(git config:*)",
+      "Bash(git config user.email \"andy2026@163.com\")",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
